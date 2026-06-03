@@ -17,21 +17,12 @@ class LangAlgListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by LangAlgParser#declaracoes.
-    def enterDeclaracoes(self, ctx:LangAlgParser.DeclaracoesContext):
+    # Enter a parse tree produced by LangAlgParser#corpo.
+    def enterCorpo(self, ctx:LangAlgParser.CorpoContext):
         pass
 
-    # Exit a parse tree produced by LangAlgParser#declaracoes.
-    def exitDeclaracoes(self, ctx:LangAlgParser.DeclaracoesContext):
-        pass
-
-
-    # Enter a parse tree produced by LangAlgParser#decl_local_global.
-    def enterDecl_local_global(self, ctx:LangAlgParser.Decl_local_globalContext):
-        pass
-
-    # Exit a parse tree produced by LangAlgParser#decl_local_global.
-    def exitDecl_local_global(self, ctx:LangAlgParser.Decl_local_globalContext):
+    # Exit a parse tree produced by LangAlgParser#corpo.
+    def exitCorpo(self, ctx:LangAlgParser.CorpoContext):
         pass
 
 
@@ -41,6 +32,15 @@ class LangAlgListener(ParseTreeListener):
 
     # Exit a parse tree produced by LangAlgParser#declaracao_local.
     def exitDeclaracao_local(self, ctx:LangAlgParser.Declaracao_localContext):
+        pass
+
+
+    # Enter a parse tree produced by LangAlgParser#declaracao_global.
+    def enterDeclaracao_global(self, ctx:LangAlgParser.Declaracao_globalContext):
+        pass
+
+    # Exit a parse tree produced by LangAlgParser#declaracao_global.
+    def exitDeclaracao_global(self, ctx:LangAlgParser.Declaracao_globalContext):
         pass
 
 
@@ -89,15 +89,6 @@ class LangAlgListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by LangAlgParser#tipo_basico_ident.
-    def enterTipo_basico_ident(self, ctx:LangAlgParser.Tipo_basico_identContext):
-        pass
-
-    # Exit a parse tree produced by LangAlgParser#tipo_basico_ident.
-    def exitTipo_basico_ident(self, ctx:LangAlgParser.Tipo_basico_identContext):
-        pass
-
-
     # Enter a parse tree produced by LangAlgParser#tipo_estendido.
     def enterTipo_estendido(self, ctx:LangAlgParser.Tipo_estendidoContext):
         pass
@@ -125,15 +116,6 @@ class LangAlgListener(ParseTreeListener):
         pass
 
 
-    # Enter a parse tree produced by LangAlgParser#declaracao_global.
-    def enterDeclaracao_global(self, ctx:LangAlgParser.Declaracao_globalContext):
-        pass
-
-    # Exit a parse tree produced by LangAlgParser#declaracao_global.
-    def exitDeclaracao_global(self, ctx:LangAlgParser.Declaracao_globalContext):
-        pass
-
-
     # Enter a parse tree produced by LangAlgParser#parametro.
     def enterParametro(self, ctx:LangAlgParser.ParametroContext):
         pass
@@ -149,15 +131,6 @@ class LangAlgListener(ParseTreeListener):
 
     # Exit a parse tree produced by LangAlgParser#parametros.
     def exitParametros(self, ctx:LangAlgParser.ParametrosContext):
-        pass
-
-
-    # Enter a parse tree produced by LangAlgParser#corpo.
-    def enterCorpo(self, ctx:LangAlgParser.CorpoContext):
-        pass
-
-    # Exit a parse tree produced by LangAlgParser#corpo.
-    def exitCorpo(self, ctx:LangAlgParser.CorpoContext):
         pass
 
 
